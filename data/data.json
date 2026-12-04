@@ -4,9 +4,8 @@
         "navtext": "Ayush Rai",
         "email": "ayushrai1729@gmail.com",
         "titleArray": [
-            "Full-Stack Web Developer",
-            "Software Developer",
-            "AI/ML Enthusiast"
+            "Software Engineer",
+            "AI/ML Developer"
         ],
         "resumeLink": "https://drive.google.com/file/d/1Cy99LxeUM2S1LrKb9CLJDW37urXM5HxG/view?usp=drive_link",
         "skills": [
@@ -23,15 +22,28 @@
             "/icons/MySQL.png",
             "/icons/PostgreSQL.png",
             "/icons/Git.png",
-            "/icons/Github.png",          
+            "/icons/Github.png",
             "/icons/Vercel.png",
-            "/icons/Postman.png",    
+            "/icons/Postman.png",
             "/icons/AWS.png",
             "/icons/Docker.png"
-            
-
         ],
         "projects": [
+            {
+                "title": "GitHub Repository Analyzer",
+                "type": "RepoLens",
+                "description": "RepoLens is an AI-powered repository analysis platform that transforms complex GitHub repositories into an interactive, searchable, and explainable knowledge base. Instead of manually exploring hundreds of files, developers can visualize project architecture, inspect relationships between components, and ask natural language questions about the codebase.",
+                "techStack": [
+                    "FastAPI",
+                    "Nextjs",
+                    "LangGraph",
+                    "PostgreSQL"
+                ],
+                "category": "Nextjs",
+                "image": "/images/projects/Repolens.png",
+                "liveLink": "https://repolens-ayush.vercel.app/",
+                "githubLink": "https://github.com/AyushRai7/RepoLens"
+            },
             {
                 "title": "Parking Reservation Platform",
                 "type": "ParkMate",
@@ -44,12 +56,12 @@
                     "Prisma",
                     "Stripe"
                 ],
-                "category" : "Nextjs",
+                "category": "Nextjs",
                 "image": "/images/projects/Parkmate.png",
                 "liveLink": "https://parkmate-ayush.vercel.app/",
                 "githubLink": "https://github.com/AyushRai7/ParkMate"
             },
-             {
+            {
                 "title": "News Aggregation Platform",
                 "type": "Newsmania",
                 "description": "NewsMania is a full-stack MERN news aggregation platform that delivers real-time articles from multiple sources. Users can browse news by category, bookmark articles, and search content, while the system supports AI-powered summarization and multilingual translation for an enhanced reading experience and fast response by redis caching.",
@@ -61,49 +73,41 @@
                     "MongoDB",
                     "Redis"
                 ],
-                "category" : "React",
+                "category": "React",
                 "image": "/images/projects/NewsMania.png",
                 "liveLink": "",
                 "githubLink": "https://github.com/AyushRai7/The-NewsMania"
-            },
+            }
+        ],
+        "experience": [
             {
-                "title": "Text-to-Speech Converter",
-                "type": "Text-to-Speech Converter",
-                "description": "Text-to-Speech Converter is a lightweight web application that converts written text into natural-sounding speech across multiple languages.",
-                "techStack": [
-                    "HTML",
-                    "CSS",
-                    "JavaScript"
+                "position": "Software Engineering Intern",
+                "company": "Xelron AI",
+                "location": "Remote",
+                "duration": "April 2026 - July 2026",
+                "description": "Sample internship description — replace this with a short summary of your role, team, and the work you contributed.",
+                "highlights": [
+                    "Built FastAPI and LangGraph backend for a GenAI tool that analyzes GitHub PRs, generates code documentation, and supports developer chat",
+                    "Set up a RAG pipeline with LangChain and ChromaDB to embed and retrieve code context across large repos, powering accurate PR Q&A",
+                    "Iterated on prompts and added output validation to cut hallucinated summaries, handled edge cases like oversized diffs and binary files."
                 ],
-                "category" : "HTML",
-                "image": "/images/projects/Text-to-speech.png",
-                "liveLink": "https://ayushrai7.github.io/Text-to-Speech-Converter/",
-                "githubLink": "https://github.com/AyushRai7/Text-to-Speech-Converter"
-            },
-            {
-                "title": "Weather Application",
-                "type": "weathApp",
-                "description": "Weather App is a responsive web application that provides real-time weather information based on user-searched locations. Built with HTML, CSS, and JavaScript, it integrates a third-party weather API to display current conditions, temperature, and weather forecasts through a clean and intuitive interface.",
                 "techStack": [
-                    "HTML",
-                    "CSS",
-                    "JavaScript"
-                ],
-                "category" : "HTML",
-                "image": "/images/projects/WeatherApp.png",
-                "liveLink": "https://ayushrai7.github.io/WeatherApp/",
-                "githubLink": "https://github.com/AyushRai7/WeatherApp"
+                    "Python",
+                    "FastAPI",
+                    "LangGraph",
+                    "RAG"
+                ]
             }
         ],
         "about": {
-            "main": "I’m Ayush Rai, a passionate full-stack web developer based in India with a strong interest in building scalable and user-focused web applications.",
+            "main": "I’m Ayush Rai, a passionate software engineer based in India with a strong interest in building scalable software systems and AI-powered applications.",
             "skills": [
-                "Software Development",
                 "Full Stack Development",
-                "UI / UX Design"
+                "Generative AI & Machine Learning",
+                "System Design"
             ],
             "journey": "Currently pursuing a B.Tech in Computer Science and Engineering, I have hands-on experience working with modern web technologies through personal projects, hackathons, and competitive programming.",
-            "passion": "I enjoy solving real-world problems through clean code and thoughtful system design. My recent work focuses on full-stack applications, authentication systems, payments, and performance optimization.",
+            "passion": "I enjoy turning complex problems into practical software solutions. My work spans full-stack applications, scalable backend systems, and AI/ML. I focus on writing clean code, improving system performance, and building products that solve real problems.",
             "connect": "Explore my portfolio and let’s connect for collaborations!"
         },
         "socialLinks": {

@@ -11,7 +11,7 @@ const NavbarServer = ({
   path,
 }) => {
   const { navtext, email } = data.data;
-  const sections = ["home", "skills", "projects", "about-me", "contact"];
+  const sections = ["home", "skills", "experience", "projects", "about-me", "contact"];
 
   return (
     <nav className="bg-transparent fixed top-0 w-full z-50 h-16 md:h-24 px-6 md:px-10">

@@ -8,7 +8,7 @@ const NavbarClient = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
-  const sections = ['home', 'skills', 'projects', 'about-me', 'contact'];
+  const sections = ['home', 'skills', 'experience', 'projects', 'about-me', 'contact'];
 
   const path = usePathname()
 
